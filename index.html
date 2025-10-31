@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Afsheen Zaib | Portfolio</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body class="bg-gray-900 text-gray-100 transition-colors duration-500">
+    <!-- Header -->
+    <header class="fixed top-0 left-0 w-full bg-gray-800 shadow-lg z-50">
+      <nav class="container mx-auto flex justify-between items-center py-4 px-6">
+        <h1 class="text-2xl font-bold text-teal-400">Afsheen Zaib</h1>
+        <ul class="flex space-x-6">
+          <li><a href="#about" class="nav-link hover:text-teal-400 transition">About</a></li>
+          <li><a href="#skills" class="nav-link hover:text-teal-400 transition">Skills</a></li>
+          <li><a href="#projects" class="nav-link hover:text-teal-400 transition">Projects</a></li>
+          <li><a href="#contact" class="nav-link hover:text-teal-400 transition">Contact</a></li>
+        </ul>
+        <button
+          id="theme-toggle"
+          class="p-2 rounded-full bg-teal-500 text-white hover:bg-teal-600 transition"
+        >
+          🌙
+        </button>
+      </nav>
+    </header>
+
+```
+<!-- About Section (two-column responsive) -->
+<section id="about" class="min-h-screen flex items-center px-6 pt-28">
+  <div class="container mx-auto">
+    <div class="flex flex-col lg:flex-row items-center lg:items-stretch gap-8">
+      <!-- Left: text -->
+      <div class="lg:w-2/3 w-full flex flex-col justify-center text-left">
+        <h2 class="text-4xl lg:text-5xl font-bold mb-4 text-teal-400">
+          Hello, I'm Afsheen Zaib
+        </h2>
+        <p class="max-w-3xl text-gray-300 leading-relaxed mb-6 about-text">
+          A Computer Science Engineer passionate about exploring new tech trends and building
+          innovative projects. I enjoy solving new complex problems and learning new programming
+          skills.
+        </p>
+
+        <div class="flex flex-wrap gap-4">
+          <a href="#projects" class="btn inline-block">See Projects</a>
+          <a href="#contact" class="btn btn-outline inline-block">Contact Me</a>
+        </div>
+      </div>
+
+      <!-- Right: circular profile image -->
+      <div class="lg:w-1/3 w-full flex justify-center lg:justify-end">
+        <div class="profile-img-outer relative">
+          <img
+            src="portfolio.pf.jpg"
+            alt="Profile Picture"
+            class="profile-img object-cover rounded-full w-56 h-56 border-4 border-teal-500 shadow-lg"
+            id="profile-photo"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="py-16 bg-gray-800 text-center px-6">
+  <h2 class="text-3xl font-bold mb-8 text-teal-400">Skills</h2>
+  <div class="max-w-5xl mx-auto">
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-3 gap-6">
+      <div class="skill-card flex items-center justify-center">HTML</div>
+      <div class="skill-card flex items-center justify-center">CSS</div>
+      <div class="skill-card flex items-center justify-center">JavaScript</div>
+      <div class="skill-card flex items-center justify-center">C++</div>
+      <div class="skill-card flex items-center justify-center">C#</div>
+      <div class="skill-card flex items-center justify-center">Python</div>
+    </div>
+  </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="py-16 text-center px-6">
+  <h2 class="text-3xl font-bold mb-8 text-teal-400">Projects</h2>
+  <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3 max-w-6xl mx-auto">
+    <div class="project-card">
+      <h3 class="text-xl font-semibold mb-2">Amazon Clone</h3>
+      <p>A responsive e-commerce website replicating the core features of Amazon.</p>
+      <a href="#" class="btn">View Project</a>
+    </div>
+
+    <div class="project-card">
+      <h3 class="text-xl font-semibold mb-2">Hospital Management System</h3>
+      <p>A web-based system for managing hospital operations efficiently.</p>
+      <a href="#" class="btn">View Project</a>
+    </div>
+
+    <div class="project-card">
+      <h3 class="text-xl font-semibold mb-2">Hostel Management System</h3>
+      <p>An application for managing hostel details effectively.</p>
+      <a href="#" class="btn">View Project</a>
+    </div>
+
+    <div class="project-card">
+      <h3 class="text-xl font-semibold mb-2">Rock Paper Scissors Game</h3>
+      <p>A fun and interactive game built using JavaScript.</p>
+      <a href="#" class="btn">Play Game</a>
+    </div>
+
+    <div class="project-card">
+      <h3 class="text-xl font-semibold mb-2">Weather App</h3>
+      <p>A weather forecast web app that fetches live weather data using an external API.</p>
+      <a href="#" class="btn">View Project</a>
+    </div>
+
+    <div class="project-card">
+      <h3 class="text-xl font-semibold mb-2">Portfolio Website</h3>
+      <p>My personal portfolio website showcasing my projects, skills, and contact details.</p>
+      <a href="#" class="btn">View Project</a>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="py-16 bg-gray-800 text-center px-6">
+  <h2 class="text-3xl font-bold mb-8 text-teal-400">Contact Me</h2>
+  <form class="max-w-xl mx-auto bg-gray-900 p-8 rounded-lg shadow-lg space-y-4">
+    <input type="text" placeholder="Your Name" class="input-field" />
+    <input type="email" placeholder="Your Email" class="input-field" />
+    <textarea placeholder="Your Message" class="input-field h-32"></textarea>
+    <button type="submit" class="btn w-full">Send Message</button>
+  </form>
+</section>
+
+<!-- Footer -->
+<footer class="bg-gray-900 py-4 text-center text-gray-500 text-sm">
+  © 2025 Afsheen Zaib. All Rights Reserved.
+</footer>
+
+<script src="script.js"></script>
+```
+
+  </body>
+</html>

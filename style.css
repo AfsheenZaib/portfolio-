@@ -1,0 +1,267 @@
+/* Smooth Scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Base Styles */
+body {
+  background-color: #0e0f10;
+  color: #f2f2f2;
+  font-family: 'Inter', sans-serif;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* Header */
+header {
+  background-color: #141616;
+  transition: background-color 0.4s ease;
+}
+
+/* Headings */
+h2 {
+  color: #337469; /* Teal accent */
+  font-weight: 700;
+  transition: color 0.4s ease;
+}
+
+/* === About (profile image + ring) === */
+.profile-img-outer {
+  position: relative;
+  width: 210px;   /* increased size */
+  height: 210px;  /* increased size */
+  display: inline-block;
+}
+
+/* circular image */
+.profile-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 9999px; /* full circle */
+  background-color: #1e1f20;
+  display: block;
+  object-fit: cover;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  border: 4px solid rgba(255,255,255,0.03);
+}
+
+/* decorative ring behind the avatar */
+.profile-ring {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 220px;   /* increased size */
+  height: 220px;  /* increased size */
+  border-radius: 9999px;
+  box-shadow: 0 0 0 6px rgba(20,21,22,0.6), 0 8px 30px rgba(14,165,233,0.06);
+  transition: transform 0.35s ease, box-shadow 0.35s ease, opacity 0.35s ease;
+  z-index: -1;
+  opacity: 0.95;
+}
+
+/* hover effect on image */
+.profile-img:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 18px 40px rgba(14,165,233,0.12);
+}
+
+/* make sure it stacks nicely on mobile */
+@media (max-width: 1024px) {
+  .profile-img-outer {
+    width: 180px;
+    height: 180px;
+  }
+  .profile-ring { width: 188px; height: 188px; }
+}
+
+/* Skill Cards */
+.skill-card {
+  background: linear-gradient(145deg, #1b1c1d, #262727);
+  color: #f5f5f5;
+  padding: 1.2rem;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.4s ease;
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  text-align: center;
+}
+.skill-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  background: linear-gradient(145deg, #2a2b2c, #333535);
+  box-shadow: 0 6px 22px rgba(94, 234, 212, 0.12);
+}
+
+/* Project Cards */
+.project-card {
+  background-color: #1a1b1c;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  color: #e5e5e5;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.4s ease;
+}
+.project-card:hover {
+  transform: translateY(-6px);
+  background-color: #242526;
+  box-shadow: 0 6px 25px rgba(94, 234, 212, 0.25);
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  background-color: #003f4c; /* teal */
+  color: #ffffff;
+  padding: 0.6rem 1.3rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  text-decoration: none;
+  margin-top: 15px;
+}
+.btn:hover {
+  background-color: #14b8a6;
+  transform: scale(1.03);
+}
+
+/* outlined button */
+.btn-outline {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.06);
+  color: #e6f7f5;
+}
+.btn-outline:hover {
+  background-color: rgba(20,184,166,0.08);
+  border-color: rgba(20,184,166,0.2);
+}
+
+/* Input Fields */
+.input-field {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  border: none;
+  outline: none;
+  background-color: #161818;
+  color: #f2f2f2;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+.input-field:focus {
+  background-color: #202324;
+}
+
+/* Sections */
+section {
+  padding: 4rem 0;
+}
+
+/* Section Backgrounds (Dark Mode) */
+#about {
+  background-color: #0e0f10;
+}
+#skills {
+  background-color: #121314;
+  padding-bottom: 1rem; /* Reduced extra space */
+}
+#projects {
+  background-color: #171819;
+}
+#contact {
+  background-color: #0e0f10;
+}
+
+/* Footer */
+footer {
+  background-color: #141616;
+  color: #b0b0b0;
+  text-align: center;
+  padding: 1.5rem 0;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* 🌤️ Light Mode */
+.light {
+  background-color: #f7f9fa;
+  color: #111;
+}
+
+.light header {
+  background-color: #f1f3f4;
+}
+.light h2 {
+  color: #0d9488; /* teal accent */
+}
+
+/* Light Mode Section Backgrounds */
+.light section {
+  background-color: #ffffff;
+}
+.light #about {
+  background: linear-gradient(145deg, #e8f6f4, #ffffff);
+}
+.light #skills {
+  background-color: #f4f9f8;
+  padding-bottom: 1rem; /* Reduced spacing */
+}
+.light #projects {
+  background-color: #f8fbfa;
+}
+.light #contact {
+  background-color: #ffffff;
+}
+
+/* Light Mode Profile */
+.light .profile-img {
+  background-color: #e3f5f3;
+  color: #0d9488;
+}
+
+/* Light Mode Cards */
+.light .project-card,
+.light .input-field {
+  background-color: #ffffff;
+  color: #111;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+}
+
+.light .skill-card {
+  background: linear-gradient(145deg, #e8f6f4, #ffffff);
+  color: #111;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+}
+
+/* Buttons in Light Mode */
+.light .btn {
+  background-color: #2e786f;
+  color: #ffffff;
+}
+.light .btn:hover {
+  background-color: #294240;
+}
+
+/* Footer Light Mode */
+.light footer {
+  background-color: #f1f3f4;
+  color: #555;
+}
+
+/* ✅ Fix for Light Mode Text Visibility */
+.light p,
+.light .bio,
+.light .about-text,
+.light .description,
+.light #about p,
+.light #projects p,
+.light #contact p {
+  color: #222 !important; /* Darker text for readability */
+}
+
+/* small tweak - active nav link */
+.nav-link.active {
+  color: #325847; /* light teal */
+  font-weight: 600;
+}
